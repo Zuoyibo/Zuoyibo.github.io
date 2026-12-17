@@ -169,7 +169,7 @@ body[data-lang="zh"] .hero-name { letter-spacing: .06em; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url("img/hero-cover.jpg?v=2");
+  background-image: url("img/hero-cover.jpg?v=3");
   background-repeat: no-repeat;
   /* 30% (not "right") keeps the name/buttons column — which sits around
      the image's own 10-40% width, not its center — in view across common
